@@ -6,8 +6,10 @@ COS30045 Data Visualisation team project (2026). An interactive D3 data story bu
 
 | Name | Student ID | Role |
 |---|---|---|
-| Bui Dang Minh | 105716425 | Website displaying an interactive data visualisation and associated code |
-| Nguyen Nhu Tuan Long | 106216078 | Design Book and KNIME workflow |
+| Bui Dang Minh | 105716425 | Interactive website & D3.js development, UI/CSS & usability testing, Design Book co-author |
+| Nguyen Nhu Tuan Long | 106216078 | Interactive website & D3.js development, KNIME data processing workflow, Design Book co-author |
+
+Both team members collaborated closely on the Design Book, data exploration, and pair-programming the D3.js visualisations.
 
 ## Structure
 
